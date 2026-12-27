@@ -12,6 +12,8 @@
 | `assets/workshop-background.mp4` | 创意工坊背景视频 |
 | `assets/sherry-animated-portrait.mp4` | 动态立绘预览（不透明背景） |
 | `source/Sherry-Real-Final.psd` | 立绘 PSD 源文件，供二次修改 |
+| `ae/sherry-portrait-4s.aep` | After Effects 动态立绘工程（4 秒循环） |
+| `ae/sherry-portrait-8s.aep` | After Effects 动态立绘工程（8 秒循环） |
 
 ## 使用方法
 
@@ -20,7 +22,18 @@
 3. GIF 体积过大时，可用 [gifsicle](https://www.lcdf.org/gifsicle/) 压缩。
 4. 在 Steam 个人资料编辑页，将作品设置到展柜。
 
-AE 动态工程、AutoSway、Duik 等第三方插件和工具不在本仓库内，请从各自官方渠道获取。
+## 依赖工具（均不包含在本仓库内，请从官方渠道获取）
+
+打开 AE 工程需要以下脚本。请自行从官方渠道获取并遵守其许可。
+
+| 工具 | 用途 | 官方地址 |
+| :--- | :--- | :--- |
+| Duik Bassel.2 | 骨骼绑定与动画（选择 16.2.x 版本） | <https://github.com/RxLaboratory/Duik/releases> |
+| AutoSway | 自动摆动（付费脚本） | <https://aescripts.com/autosway/> |
+| gifsicle | GIF 压缩 | <https://www.lcdf.org/gifsicle/> |
+| steam.design | 生成 Steam 展柜 | <https://steam.design/> |
+
+AE 工程内可能包含作者本机的素材路径，打开时若提示素材丢失，请在 AE 中重新链接。
 
 ## 许可证
 
